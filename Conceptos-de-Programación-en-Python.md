@@ -16,7 +16,7 @@ Por ejemplo, considere la siguiente clase en Python:
 En este ejemplo, Numero es una clase que tiene un atributo num y un método imprimir_num que imprime el valor de num
 
 ## Objetos
-Objetos
+
 Un objeto es una instancia única de una clase que representa una entidad con un estado y comportamiento definidos por sus atributos y métodos. Cuando se crea una nueva clase, se define un nuevo tipo de objeto, lo que permite crear instancias de ese tipo. Cada instancia de una clase puede tener atributos que mantienen su estado, así como métodos que permiten interactuar y modificar dicho estado.
 
 Por ejemplo, si creamos una instancia de la clase Numero:
@@ -26,7 +26,7 @@ Por ejemplo, si creamos una instancia de la clase Numero:
 ```
 Aquí, mi_numero es un objeto de la clase Numero con el estado inicial definido por el valor 5.
 
-Constructores
+## Constructores
 Un constructor es un método especial en las clases de programación orientada a objetos que se utiliza para inicializar objetos. En Python, este método es __init__(). El constructor se llama automáticamente al crear una nueva instancia de una clase, permitiendo la inicialización de los atributos del objeto.
 
 Características de los constructores:
@@ -53,17 +53,17 @@ Al crear una instancia de Persona:
 Aquí, el método __init__ inicializa los atributos nombre y edad para el objeto juan.
 
 # List y Tuple
-Listas
+## Listas
 Las listas son estructuras de datos que permiten almacenar una colección ordenada de elementos que pueden ser de diferentes tipos. Son mutables, lo que significa que se pueden modificar después de su creación. Python tiene un tipo de lista integrado llamado "list". Los literales de lista se escriben entre corchetes [ ]. Se pueden usar la función len() y los corchetes [ ] para acceder a los elementos.
 
-Creación de listas
+### Creación de listas
 Un patrón común es comenzar una lista como una lista vacía [] y luego usar métodos como append() o extend() para agregarle elementos:
 ```python
     mi_lista = []          # Empieza como una lista vacía
     mi_lista.append('a')   # Usamos .append('a') para agregar un solo valor 
     mi_lista.extend(['b', 'c'])   # Usamos .extend(['b', 'c']) para agregar múltiples valores
 ```
-Métodos para agregar elementos
+### Métodos para agregar elementos
 append(): Añade un solo elemento al final de la lista.
 extend(): Añade todos los elementos de un iterable (como otra lista) al final de la lista actual.
 Por ejemplo:
@@ -72,7 +72,7 @@ Por ejemplo:
     mi_lista.append(4)         # mi_lista ahora es [1, 2, 3, 4]
     mi_lista.extend([5, 6])    # mi_lista ahora es [1, 2, 3, 4, 5, 6]
 ```
-Acceso a los elementos
+### Acceso a los elementos
 Si tenemos una lista a con 3 elementos almacenados en ella, podemos acceder a los mismos usando corchetes y un índice, que va desde 0 hasta n-1, siendo n el tamaño de la lista.
 ```python
     a = [10, 20, 30]
@@ -87,7 +87,7 @@ De la misma manera, podemos acceder al penúltimo elemento usando [-2].
 ```python
     print(a[-2])  # Imprime: 20
 ```
-Listas anidadas
+### Listas anidadas
 Es posible tener listas anidadas, es decir, una lista dentro de otra lista. Para acceder a sus elementos, solo tenemos que usar corchetes [] tantas veces como niveles de anidado tengamos.
 
 Por ejemplo:
